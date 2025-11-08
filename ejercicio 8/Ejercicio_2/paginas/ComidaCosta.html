@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comida de la Costa</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fff8ef;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #f7d9aa;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin: 0;
+            color: #8b4513;
+            font-size: 2.5em;
+        }
+
+        img.banner {
+            width: 100%;
+            max-height: 350px;
+            object-fit: cover;
+            border-bottom: 4px solid #e2b97f;
+        }
+
+        p {
+            width: 80%;
+            margin: 20px auto;
+            text-align: justify;
+            line-height: 1.7;
+        }
+
+        .comida1 {
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            margin: 20px 0;
+        }
+
+        .imagenes {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        .imagenes img {
+            width: 250px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .imagenes img:hover {
+            transform: scale(1.05);
+        }
+
+        h2 {
+            color: #a0522d;
+            margin-top: 40px;
+        }
+
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0 50px;
+        }
+
+        .links a {
+            background-color: #ffcf88;
+            padding: 10px 18px;
+            border-radius: 20px;
+            color: #5a2d0c;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            background-color: #f7b15c;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Comida de la Costa</h1>
+    </header>
+
+    <img src="/ejercicio 8/Ejercicio_2/imagenes/bannerCosta.jpg" alt="bannerCosta" class="banner">
+
+    <p>
+        Hoy en día cuando un visitante o incluso un peruano se sientan a degustar alguno de los platos peruanos, quizá no sabe que está experimentando el resultado de una fascinante evolución de comidas y culturas. Con la llegada de los españoles se introdujo a esta parte de América nuevas especies de animales, frutas y plantas. La cocina peruana representa una simbiosis de culturas culinarias. No sólo tiene hondas raíces pre incas, incas y coloniales hispanas, sino también que a lo largo de su historia ha incorporado estilos gastronómicos mulatos, europeos y orientales.
+    </p>
+
+    <img src="/ejercicio 8/Ejercicio_2/imagenes/comida_1.jpg" alt="comida_1" class="comida1">
+
+    <p>
+        Cada región costera, diferente en fauna y flora, adapta su cocina de acuerdo a los productos de sus aguas. El chupe de camarón; plato originario y típico del departamento de Arequipa, es uno de los platos más refinados de la costa peruana. Se trata de una sopa espesa a base de pescado y camarones, así como también papas, leche y ají. En el Perú existen variedades de chupes, como: Chupe de habas, Chupe de Zapallo, Chupe de Olluquito, etc. Los choritos a la chalaca son un aperitivo popular en épocas de verano. La cocina costeña cuenta con más de 250 postres tradicionales desde el siglo XIX, esta gran variedad se ha originado principalmente en las ciudades costeras desde la época del Virreinato del Perú, como el suspiro a la limeña, los picarones, el turrón, la mazamorra morada, entre otros.
+    </p>
+
+    <div class="imagenes">
+        <img src="/ejercicio 8/Ejercicio_2/imagenes/comida_2.jpg" alt="comida_2">
+        <img src="/ejercicio 8/Ejercicio_2/imagenes/comida_3.jpg" alt="comida_3">
+        <img src="/ejercicio 8/Ejercicio_2/imagenes/comida_4.jpg" alt="comida_4">
+    </div>
+
+    <h2>Enlaces de interés</h2>
+    <div class="links">
+        <a href="http://comidasperuanas.net/">Comidas Peruanas</a>
+        <a href="https://www.cocinaperu.com">Cocina Perú</a>
+        <a href="https://limadelivery.com">Lima Delivery</a>
+    </div>
+</body>
+</html>
